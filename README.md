@@ -56,5 +56,3 @@ Features include:
 3. Open the Jupyter Notebook.
 4. Run all cells to reproduce the analysis and model.
 
-## Author
-Dnyaneshwar Nimbhorkar
